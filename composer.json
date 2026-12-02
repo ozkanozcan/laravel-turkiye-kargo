@@ -1,0 +1,66 @@
+{
+    "name": "ozkanozcan/laravel-turkiye-kargo",
+    "description": "Laravel 11-13 Turkish carriers: carrier registry, tracking links, tracking number detection, a unified shipment status model and a driver framework",
+    "keywords": ["laravel", "turkiye", "turkey", "kargo", "cargo", "shipping", "tracking", "yurtici", "aras", "ptt", "mng", "surat", "hepsijet"],
+    "homepage": "https://github.com/ozkanozcan/laravel-turkiye-kargo",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Özkan Özcan",
+            "email": "ozkan@ozcanyazilim.com.tr",
+            "homepage": "https://ozcanyazilim.com.tr",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/events": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/validation": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.0|^11.0|^12.0"
+    },
+    "suggest": {
+        "ozkanozcan/laravel-turkiye": "Turkish province and district names for sender and recipient addresses (optional, no dependency)."
+    },
+    "autoload": {
+        "psr-4": {
+            "OzkanOzcan\\LaravelTurkiyeKargo\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "OzkanOzcan\\LaravelTurkiyeKargo\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "OzkanOzcan\\LaravelTurkiyeKargo\\KargoServiceProvider"
+            ],
+            "aliases": {
+                "Kargo": "OzkanOzcan\\LaravelTurkiyeKargo\\KargoFacade"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html coverage"
+    },
+    "config": {
+        "sort-packages": true,
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
